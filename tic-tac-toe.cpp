@@ -1,3 +1,11 @@
+
+/*
+Belle Biery
+9/23/25
+Tic-Tac-Toe emulator for two players
+https://www.w3schools.com/cpp/cpp_ref_cstring.asp
+*/
+
 #include <iostream>
 #include <cstring>
 
